@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1755746524" />
+    <testcase name="test_riscv_single_cycle" classname="test.test_single" file="/home/prem/asic_tools/RISC_V/RGB/single_cycle/test/test_single.py" lineno="19" time="0.003787517547607422" sim_time_ns="151.0" ratio_time="39867.80208989047" />
+  </testsuite>
+</testsuites>
